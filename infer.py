@@ -3,6 +3,7 @@ import os, torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
 from peft import PeftModel
 
+
 # Se você baixou o modelo para uma pasta local, defina MODEL_PATH
 BASE = os.getenv("MODEL_PATH", "").strip() or "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
 LOCAL_ONLY = bool(os.getenv("MODEL_PATH", "").strip())  # True se apontou para pasta local
